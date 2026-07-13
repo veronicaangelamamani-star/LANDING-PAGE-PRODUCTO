@@ -1,0 +1,1799 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Canon SELPHY CP1500 - Fotos que cobran vida</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Parkinsans:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --pink-bg:#fbe4e2;
+    --pink-bg-2:#f6dcd9;
+    --yellow:#f2d24a;
+    --mint:#a9e0c9;
+    --lilac:#c9b6ef;
+    --salmon:#f2a9a0;
+    --ink:#1c1730;
+    --footer:#150f28;
+    --text-dark:#241f38;
+    --text-gray:#6b6478;
+    --white:#ffffff;
+    --card-blue:#bfe0e6;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Poppins',sans-serif;
+    color:var(--text-dark);
+    background-color:#fdf3f2;
+    background-image:
+      linear-gradient(rgba(242, 169, 160, 0.2) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(242, 169, 160, 0.2) 1px, transparent 1px);
+    background-size:40px 40px;
+    overflow-x:hidden;
+  }
+  h1,h2,h3,.display{
+    font-family:'Parkinsans',sans-serif;
+  }
+  .container{
+    max-width:1240px;
+    margin:0 auto;
+    padding:0 clamp(18px,4vw,40px);
+  }
+  img{max-width:100%;display:block;}
+  a{text-decoration:none;color:inherit;}
+  ul{list-style:none;}
+
+  /* ---------- Placeholder helper ---------- */
+  .ph{
+    background:linear-gradient(135deg,#e9e4f5,#f6dcd9);
+    display:flex;align-items:center;justify-content:center;
+    color:#9d94b8;font-size:12px;text-align:center;
+    font-family:'Poppins',sans-serif;letter-spacing:.05em;
+    text-transform:uppercase;
+    border-radius:14px;
+    position:relative;
+    overflow:hidden;
+  }
+  .ph span{padding:8px;opacity:.8;}
+
+  /* ---------- Badge / eyebrow ---------- */
+  .badge{
+    display:inline-block;
+    background:var(--white);
+    color:var(--text-dark);
+    font-family:'Poppins',sans-serif;
+    font-size:12px;
+    font-weight:500;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    padding:6px 14px;
+    border-radius:0;
+    margin-bottom:18px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.04);
+  }
+  .badge.on-pink{background:var(--white);}
+  .beneficios .badge,
+  .conectate .badge,
+  .conoce .badge,
+  .configurador .badge,
+  .color-section .badge,
+  .historias .badge{
+    background:#fdf3f2;
+    color:#210B2C;
+  }
+  .center{text-align:center;}
+  .section-title{
+    font-size:34px;
+    font-weight:700;
+    color:var(--text-dark);
+    line-height:1.25;
+    margin-bottom:14px;
+  }
+  .section-sub{
+    color:var(--text-gray);
+    font-size:15px;
+    max-width:520px;
+  }
+  .section-sub.center{margin:0 auto;}
+
+  /* ================= HEADER ================= */
+  header{
+    background:transparent;
+    position:sticky;top:0;z-index:50;
+    padding:14px 0;
+  }
+  .nav-wrap{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:8px 18px;
+    max-width:1240px;margin:0 auto;
+    background:var(--white);
+    border:1px solid #210B2C;
+    border-radius:6px;
+  }
+  .logo{display:flex;align-items:center;width:108px;transform:translateX(1cm);}
+  .logo img{width:100%;height:auto;display:block;filter:brightness(0) saturate(100%) invert(9%) sepia(38%) saturate(1958%) hue-rotate(256deg) brightness(91%) contrast(105%);}
+  .menu-toggle{position:absolute;opacity:0;pointer-events:none;}
+  .menu-icon{
+    width:28px;
+    height:22px;
+    display:none;
+    flex-direction:column;
+    justify-content:space-between;
+    cursor:pointer;
+    transform:translateX(-1cm);
+  }
+  .menu-icon span{
+    display:block;
+    height:3px;
+    width:100%;
+    background:#210B2C;
+    border-radius:999px;
+  }
+  nav{
+    display:block;
+  }
+  nav ul{
+    display:flex;
+    gap:40px;
+    align-items:center;
+    transform:translateX(-1cm);
+  }
+  nav a{
+    display:inline-block;
+    font-size:12px;
+    font-weight:500;
+    color:#210B2C;
+    letter-spacing:.04em;
+    border-bottom:none;
+    padding-bottom:0;
+  }
+  .menu-close{
+    position:absolute;
+    top:42px;
+    right:42px;
+    width:42px;
+    height:42px;
+    border:2px solid rgba(33,11,44,.55);
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#210B2C;
+    font-size:18px;
+    font-weight:700;
+    cursor:pointer;
+    display:none;
+  }
+  .btn{
+    font-size:13px;font-weight:600;
+    padding:12px 26px;border-radius:999px;
+    border:none;cursor:pointer;
+  }
+  .btn-dark{background:var(--ink);color:var(--white);}
+  .btn-yellow{background:var(--yellow);color:var(--text-dark);}
+
+  /* ================= HERO ================= */
+  .hero {
+    background-color: #fdf3f2;
+    background-image: 
+      linear-gradient(rgba(242, 169, 160, 0.2) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(242, 169, 160, 0.2) 1px, transparent 1px);
+    background-size: 40px 40px;
+    padding-top: clamp(56px,8vw,100px);
+    padding-bottom: 20px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero .container {
+    max-width: 1240px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 15;
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: minmax(320px, 0.72fr) minmax(560px, 1.28fr);
+    gap: clamp(28px,5vw,60px);
+    align-items: center;
+    width: 100%;
+  }
+  .hero-left {
+    padding-left: 20px;
+    max-width: 460px;
+    transform: translateY(-2.5cm) scale(1.3);
+    transform-origin: left center;
+  }
+  .hero-eyebrow {
+    display: inline-block;
+    background: var(--white);
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: .12em;
+    color: var(--text-dark);
+    padding: 6px 14px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+  }
+  .hero h1 {
+    font-size: clamp(37px, 4vw, 52px);
+    font-weight: 800;
+    line-height: 1.05;
+    color: var(--ink);
+    margin-bottom: 30px;
+    letter-spacing: 0;
+  }
+  .hero h1 .highlight {
+    position: relative;
+    display: inline-block;
+  }
+  .hero h1 .highlight::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: var(--yellow);
+    border-radius: 999px;
+    z-index: -1;
+  }
+  .hero p {
+    font-size: 13px;
+    color: var(--text-dark);
+    max-width: 420px;
+    margin-bottom: 28px;
+    line-height: 1.6;
+    font-weight: 500;
+  }
+  .hero-actions {
+    display: flex;
+    align-items: center;
+    position: relative;
+    margin-left: 28px;
+  }
+  .hero-actions .accent-marks {
+    position: absolute;
+    left: -35px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .hero-actions .accent-marks span {
+    display: block;
+    width: 12px;
+    height: 3px;
+    background: #f2a9a0;
+    border-radius: 2px;
+    transform: rotate(-15deg);
+  }
+  .hero-actions .accent-marks span:nth-child(2) {
+    width: 16px;
+    transform: translateX(-4px) rotate(-15deg);
+  }
+  .hero-actions .accent-marks span:nth-child(3) {
+    width: 12px;
+  }
+  .btn-yellow-large {
+    background: var(--yellow);
+    color: var(--text-dark);
+    font-size: 14px;
+    font-weight: 600;
+    padding: 14px 32px;
+    border-radius: 999px;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(242, 210, 74, 0.3);
+    transition: transform 0.2s;
+  }
+  .btn-yellow-large:hover { transform: translateY(-2px); }
+
+  .hero-visual {
+    position: relative;
+    height: clamp(360px, 44vw, 560px);
+    width: 100%;
+    align-self: center;
+    transform: translateY(-2cm);
+  }
+  .hero-visual .printer-main {
+    position: absolute;
+    top: 16%;
+    left: 10%;
+    width: 84%;
+    z-index: 6;
+    transform: translate(-1cm, -1cm);
+    filter:
+      drop-shadow(0 22px 18px rgba(28,23,48,0.18))
+      drop-shadow(0 44px 42px rgba(28,23,48,0.20))
+      drop-shadow(0 78px 78px rgba(28,23,48,0.12))
+      saturate(1.06)
+      contrast(1.04)
+      brightness(1.03);
+  }
+  .hero-visual .photo-flowers {
+    position: absolute;
+    top: 2%;
+    left: 5%;
+    width: 18%;
+    transform: translateX(-0.5cm) rotate(0deg);
+    filter: drop-shadow(0 12px 18px rgba(28,23,48,0.16)) saturate(1.04) contrast(1.03);
+    z-index: 4;
+  }
+  .hero-visual .photo-door {
+    position: absolute;
+    top: 21%;
+    left: 1%;
+    width: 12.15%;
+    transform: translate(-1cm, -1.5cm) rotate(-45deg);
+    filter: drop-shadow(0 10px 14px rgba(28,23,48,0.14)) saturate(1.04) contrast(1.03);
+    z-index: 5;
+  }
+  .hero-visual .sticker-purpose {
+    position: absolute;
+    top: -1%;
+    left: 2%;
+    width: 88px;
+    z-index: 6;
+    transform: translateX(-0.5cm) rotate(-24deg);
+    filter: drop-shadow(0 8px 12px rgba(28,23,48,0.14));
+  }
+  .hero-visual .photo-street {
+    position: absolute;
+    bottom: 12%;
+    right: 2%;
+    width: 19.2%;
+    transform: translate(-1cm, 0cm) rotate(9deg);
+    filter: drop-shadow(0 12px 18px rgba(28,23,48,0.16)) saturate(1.04) contrast(1.03);
+    z-index: 7;
+  }
+  .hero-visual .photo-porch {
+    position: absolute;
+    bottom: 3%;
+    right: 14%;
+    width: 12.48%;
+    transform: translate(-0.5cm, -1cm) rotate(-18deg);
+    filter: drop-shadow(0 10px 14px rgba(28,23,48,0.14)) saturate(1.04) contrast(1.03);
+    z-index: 8;
+  }
+  .hero-visual .sticker-happy {
+    position: absolute;
+    bottom: 21%;
+    right: 12%;
+    width: 77px;
+    transform: translate(1.8cm, -0.8cm) rotate(12deg);
+    filter: drop-shadow(0 8px 12px rgba(28,23,48,0.14));
+    z-index: 9;
+  }
+  .hero-visual .sticker-stunning {
+    position: absolute;
+    bottom: 21%;
+    right: -2%;
+    width: 92px;
+    transform: translate(-1cm, 1cm) rotate(28deg);
+    filter: drop-shadow(0 8px 12px rgba(28,23,48,0.14));
+    z-index: 9;
+  }
+
+  /* ================= BENEFICIOS ================= */
+  .beneficios{padding:100px 0;background:var(--white);}
+  .beneficios-grid{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:34px;margin-top:60px;
+  }
+  .beneficio{text-align:center;padding:0 10px;}
+  .beneficio-icon{
+    width:129px;height:129px;border-radius:0;
+    display:flex;align-items:center;justify-content:center;
+    margin:0 auto 22px;font-size:26px;
+    background:transparent;
+  }
+  .beneficio-icon img{width:100%;height:100%;object-fit:contain;}
+  .beneficio-icon.bg1,
+  .beneficio-icon.bg2,
+  .beneficio-icon.bg3,
+  .beneficio-icon.bg4{background:transparent;}
+  .beneficio h3,
+  .beneficio p{transform:translateY(-0.5cm);}
+  .beneficio h3{font-size:15px;font-weight:600;margin-bottom:10px;color:var(--text-dark);}
+  .beneficio p{font-size:13px;color:var(--text-gray);line-height:1.6;}
+
+  /* ================= CAPTURA CADA MOMENTO ================= */
+  .captura{
+    padding:80px 0;
+    background-color:#fdf3f2;
+    background-image:
+      linear-gradient(rgba(242, 169, 160, 0.2) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(242, 169, 160, 0.2) 1px, transparent 1px);
+    background-size:40px 40px;
+  }
+  .captura-grid{
+    display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:center;
+  }
+  .captura-img-wrap{position:relative;}
+  .captura-img-wrap .ph{height:360px;}
+  .captura-img-wrap .ph img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+  }
+  .captura-img-wrap .sticker{
+    position:absolute;
+    width:74px;
+    height:74px;
+    background:transparent;
+    box-shadow:none;
+    display:block;
+  }
+  .captura-img-wrap .sticker img{
+    width:100%;
+    height:100%;
+    object-fit:contain;
+    filter:drop-shadow(0 8px 14px rgba(28,23,48,.16));
+  }
+  .captura-img-wrap .sticker.top{top:-28px;right:18px;width:146px;height:146px;transform:translate(2cm,-0.5cm);}
+  .captura-img-wrap .sticker.bottom{bottom:-30px;left:-22px;width:146px;height:146px;transform:translate(-0.5cm,1.3cm);}
+  .captura-text h2{font-size:30px;line-height:1.15;margin-bottom:16px;}
+  .captura-text p{color:var(--text-gray);font-size:15px;line-height:1.7;max-width:400px;}
+
+  /* ================= CONECTATE ================= */
+  .conectate{padding:90px 0;background:var(--white);}
+  .conectate-grid{
+    display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;margin-top:60px;
+  }
+  .conex-list{display:flex;flex-direction:column;gap:34px;}
+  .conex-item{display:flex;gap:18px;align-items:center;}
+  .conex-icon{
+    width:103px;height:103px;border-radius:0;background:transparent;
+    display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;
+  }
+  .conex-icon img{width:100%;height:100%;object-fit:contain;}
+  .conex-item h4{font-size:14px;font-weight:600;margin-bottom:4px;}
+  .conex-item p{font-size:13px;color:var(--text-gray);}
+  .conectate-visual{
+    background:transparent;
+    border-radius:0;
+    height:588px;
+    position:relative;
+    transform:translateY(-0.55cm) scale(0.9);
+    transform-origin:center center;
+    overflow:visible;
+    align-self:center;
+  }
+  .conectate-visual .ph{
+    position:absolute;inset:0;
+    transform:scale(1.4);
+    background:transparent;
+    border-radius:0;
+  }
+  .conectate-visual .ph img{
+    width:100%;
+    height:100%;
+    object-fit:contain;
+    transform:none;
+  }
+  .conectate-visual .sticker{
+    position:absolute;
+    width:125px;
+    height:125px;
+    border-radius:0;
+    background:transparent;
+    box-shadow:none;
+    display:block;
+    z-index:4;
+  }
+  .conectate-visual .sticker img{
+    width:100%;
+    height:100%;
+    object-fit:contain;
+    filter:drop-shadow(0 8px 14px rgba(28,23,48,.16));
+  }
+  .conectate-visual .sticker.top{top:0;left:0;transform:translate(0.7cm,1.2cm);}
+  .conectate-visual .sticker.top{
+    width:55px;
+    height:55px;
+  }
+  .conectate-visual .sticker.top img{
+    transform:scale(3.2);
+    transform-origin:center;
+  }
+  .conectate-visual .sticker.bottom{bottom:0;right:0;width:251px;height:251px;transform:translate(1.7cm,0.7cm) rotate(10deg);}
+
+  /* ================= CONOCE TU IMPRESORA ================= */
+  .conoce{padding:90px 0;background:var(--white);text-align:center;}
+  .conoce-visual{
+    position:relative;max-width:820px;margin:70px auto 0;
+  }
+  .conoce-visual .ph{height:720px;background:transparent;overflow:visible;}
+  .conoce-visual .ph{transform:translate(-1cm,-2cm);}
+  .conoce-visual .ph img{
+    width:100%;
+    height:100%;
+    object-fit:contain;
+    filter:drop-shadow(0 28px 30px rgba(28,23,48,.22)) drop-shadow(0 8px 10px rgba(28,23,48,.10)) contrast(1.04) saturate(1.03);
+  }
+  .conoce-dot{
+    position:absolute;
+    width:12px;
+    height:12px;
+    border-radius:50%;
+    background:#000;
+    z-index:3;
+    border:0;
+    padding:0;
+    cursor:pointer;
+    box-shadow:0 0 0 2px rgba(255,255,255,.88), 0 5px 12px rgba(33,11,44,.26);
+    transition:transform .18s ease, box-shadow .18s ease;
+  }
+  .conoce-dot:hover,
+  .conoce-dot.is-active{
+    box-shadow:0 0 0 7px rgba(33,11,44,.12);
+  }
+  .conoce-dot::after{
+    content:"";
+    position:absolute;
+    left:50%;
+    top:calc(50% - .5px);
+    height:1px;
+    background:#210B2C;
+    opacity:0;
+    pointer-events:none;
+    transform-origin:left center;
+    transition:opacity .22s ease;
+  }
+  .conoce-dot.is-active::after{opacity:.75;}
+  .conoce-dot.d1::after,
+  .conoce-dot.d2::after,
+  .conoce-dot.d3::after,
+  .conoce-dot.d4::after,
+  .conoce-dot.d5::after{height:1px;}
+  .conoce-dot.d1::after{width:4cm;transform:rotate(180deg);}
+  .conoce-dot.d2::after{width:4cm;transform:rotate(0deg);}
+  .conoce-dot.d3::after{width:4cm;transform:rotate(180deg);}
+  .conoce-dot.d4::after{width:4cm;transform:rotate(0deg);}
+  .conoce-dot.d5::after{width:4cm;transform:rotate(0deg);}
+  .conoce-dot.d1{top:18%;left:28%;transform:translate(1cm,-1cm);}
+  .conoce-dot.d2{top:18%;left:67%;transform:translateY(0.2cm);}
+  .conoce-dot.d3{top:29%;left:25%;transform:translateY(-0.5cm);}
+  .conoce-dot.d4{top:31%;left:78%;transform:translate(-1.3cm,0cm);}
+  .conoce-dot.d5{top:61%;left:55%;transform:translate(0.2cm,-2cm);}
+  .callout{
+    position:absolute;font-size:11px;text-align:left;width:185px;max-width:185px;
+    background:rgba(255,255,255,.92);
+    border:1px solid rgba(33,11,44,.22);
+    border-radius:14px;
+    padding:16px 18px;
+    box-shadow:0 14px 30px rgba(28,23,48,.10);
+    opacity:0;
+    visibility:hidden;
+    pointer-events:none;
+    transition:opacity .22s ease, visibility .22s ease;
+  }
+  .callout.is-active{
+    opacity:1;
+    visibility:visible;
+  }
+  .callout b{
+    display:block;font-size:11px;font-weight:700;letter-spacing:.06em;
+    text-transform:uppercase;margin-bottom:4px;color:var(--text-dark);
+  }
+  .callout span{color:var(--text-gray);font-size:11px;line-height:1.5;}
+  .callout.c1{top:5.9%;left:-3%;transform:translate(-1.6cm,0.1cm);}
+  .callout.c2{top:10.9%;left:90%;transform:translate(-0.2cm,0.3cm);}
+  .callout.c3{top:21.9%;left:-5%;transform:translate(-2.8cm,-0.1cm);}
+  .callout.c4{top:22.9%;left:101%;transform:translate(-1.5cm,0.5cm);}
+  .callout.c5{top:49.9%;left:78%;transform:translate(0cm,-0.9cm);}
+
+  @media (min-width:901px){
+    .detalle{
+      background-color:#fdf3f2;
+      background-image:
+        linear-gradient(rgba(242, 169, 160, 0.2) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(242, 169, 160, 0.2) 1px, transparent 1px);
+      background-size:40px 40px;
+    }
+    .conoce-visual{margin-bottom:-190px;}
+  }
+
+  /* ================= GUIA RAPIDA ================= */
+  .guia{
+    padding:90px 0;
+    background-color:#fdf3f2;
+    background-image:
+      linear-gradient(rgba(242, 169, 160, 0.2) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(242, 169, 160, 0.2) 1px, transparent 1px);
+    background-size:40px 40px;
+    text-align:center;
+  }
+  .guia-grid{
+    display:flex;justify-content:center;gap:44px;margin-top:60px;flex-wrap:nowrap;
+    position:relative;
+    transform:translateX(0.8cm);
+  }
+  .nota{
+    background-image:url("assets/imported/IMG-9.webp");
+    background-size:100% 100%;
+    background-repeat:no-repeat;
+    background-position:center;
+    width:364px;
+    min-height:325px;
+    padding:80px 55px 55px;
+    border-radius:0;
+    box-shadow:none;
+    position:relative;text-align:left;
+  }
+  .nota:nth-child(1){transform:rotate(0deg);}
+  .nota:nth-child(2){transform:rotate(0deg);}
+  .nota:nth-child(3){transform:rotate(0deg);}
+  @media (min-width:901px){
+    .guia{
+      padding-bottom:34px;
+    }
+    .nota:nth-child(1){
+      transform:translateY(-0.3cm) rotate(0deg);
+    }
+    .nota:nth-child(2){
+      transform:translate(-0.1cm,-0.2cm) rotate(0deg);
+    }
+    .nota:nth-child(3){
+      transform:translateY(-0.2cm) rotate(0deg);
+    }
+    .nota{
+      background-image:none;
+    }
+    .nota::before{
+      content:"";
+      position:absolute;
+      inset:0;
+      background-image:url("assets/imported/IMG-9.webp");
+      background-size:100% 100%;
+      background-repeat:no-repeat;
+      background-position:center;
+      transform:translate(-1cm,-1cm) scale(1.2);
+      z-index:0;
+      pointer-events:none;
+    }
+    .nota .num,
+    .nota .label,
+    .nota p{
+      position:relative;
+      z-index:1;
+    }
+    .config-visual{
+      height:520px;
+    }
+    .config-visual .base,
+    .config-visual .ph{
+      display:none;
+    }
+    .config-main-img{
+      display:block;
+      width:100%;
+      height:100%;
+      object-fit:contain;
+      transform:scale(1.3);
+      transform-origin:center center;
+    }
+  }
+  .nota .clip{
+    display:none;
+  }
+  .nota .num{font-size:38px;font-weight:500;font-family:'Parkinsans',sans-serif;color:var(--text-dark);}
+  .nota .label{font-size:13px;font-weight:600;font-family:'Poppins',sans-serif;letter-spacing:.05em;text-transform:uppercase;margin-left:8px;}
+  .nota p{font-size:13px;color:var(--text-gray);margin-top:14px;line-height:1.6;max-width:5cm;}
+  .bolt{font-size:30px;align-self:center;}
+
+  /* ================= CONFIGURADOR ================= */
+  .configurador{padding:90px 0;background:var(--white);}
+  .config-grid{
+    display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;
+  }
+  .config-visual{position:relative;height:400px;}
+  .config-main-img{display:none;}
+  .config-visual .base{
+    position:absolute;inset:20px;background:var(--yellow);border-radius:16px;
+    transform:rotate(-3deg);
+  }
+  .config-visual .ph{
+    position:absolute;top:10%;left:8%;width:55%;height:60%;transform:rotate(-2deg);
+  }
+  .config-visual .ph2{
+    position:absolute;bottom:6%;right:6%;width:44%;height:38%;transform:rotate(3deg);
+    background:linear-gradient(135deg,#fff,#e9e4f5);
+  }
+  .config-tabs{display:flex;gap:26px;margin-top:26px;}
+  .config-tabs span{
+    font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+    padding-bottom:6px;border-bottom:2px solid transparent;color:var(--text-gray);cursor:pointer;
+  }
+  .config-tabs span.active{color:var(--text-gray);border-color:transparent;}
+  .configurador h2{font-size:30px;margin-bottom:16px;}
+  .configurador p{color:var(--text-gray);font-size:15px;max-width:380px;line-height:1.7;}
+  @media (min-width:901px){
+    .config-visual{
+      height:520px;
+    }
+    .config-visual .base,
+    .config-visual .ph{
+      display:none;
+    }
+    .config-main-img{
+      display:block;
+      width:100%;
+      height:100%;
+      object-fit:contain;
+    }
+  }
+
+  /* ================= CADA DETALLE ================= */
+  .detalle{padding:90px 0;background:var(--pink-bg);}
+  @media (min-width:901px){
+    .detalle{
+      background-color:#fdf3f2;
+      background-image:
+        linear-gradient(rgba(242, 169, 160, 0.2) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(242, 169, 160, 0.2) 1px, transparent 1px);
+      background-size:40px 40px;
+    }
+    .detalle-grid{
+      grid-template-columns:1fr;
+      gap:46px;
+      text-align:center;
+    }
+    .detalle-grid > div:first-child{
+      max-width:560px;
+      margin:0 auto;
+    }
+    .detalle p{
+      max-width:420px;
+      margin:0 auto;
+    }
+    .detalle-carousel{
+      max-width:760px;
+      height:360px;
+      margin:0 auto;
+    }
+  }
+  @media (max-width:900px){
+    .detalle{
+      background-color:#fdf3f2;
+      background-image:
+        linear-gradient(rgba(242, 169, 160, 0.2) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(242, 169, 160, 0.2) 1px, transparent 1px);
+      background-size:40px 40px;
+    }
+    .detalle-arrow{
+      display:none;
+    }
+    .detalle-dots{
+      display:flex;
+    }
+  }
+  .detalle-grid{
+    display:grid;grid-template-columns:1fr 1.2fr;gap:50px;align-items:center;
+  }
+  @media (min-width:901px){
+    .detalle-grid{
+      grid-template-columns:1fr;
+      gap:46px;
+      text-align:center;
+    }
+    .detalle-grid > div:first-child{
+      max-width:560px;
+      margin:0 auto;
+    }
+    .detalle p{
+      max-width:420px;
+      margin:0 auto;
+    }
+    .detalle-carousel{
+      max-width:760px;
+      margin:0 auto;
+    }
+  }
+  .detalle h2{font-size:30px;margin-bottom:16px;line-height:1.3;}
+  .detalle p{color:var(--text-gray);font-size:15px;max-width:340px;}
+  .detalle .ph{height:280px;background:linear-gradient(135deg,#2c2740,#1c1730);color:#c9c3da;}
+  .detalle-carousel{
+    position:relative;
+    height:280px;
+    border-radius:8px;
+    background:none;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    overflow:visible;
+    padding:0;
+  }
+  .detalle-slide{
+    display:none;
+    width:auto;
+    height:auto;
+    max-width:100%;
+    max-height:100%;
+    object-fit:contain;
+    transform:none;
+    filter:contrast(1.08) drop-shadow(0 28px 34px rgba(33,11,44,.18));
+  }
+  .detalle-slide.active{display:block;}
+  .dots{display:flex;gap:8px;justify-content:center;margin-top:18px;}
+  .dots button{width:8px;height:8px;border:0;padding:0;border-radius:50%;background:#d8c9c6;cursor:pointer;position:relative;z-index:3;}
+  .dots button.active{background:var(--text-dark);width:22px;border-radius:5px;}
+  .detalle-arrow{
+    position:absolute;
+    top:50%;
+    width:60px;
+    height:60px;
+    border:1px solid #210B2C;
+    border-radius:50%;
+    padding:0;
+    background:#210B2C;
+    cursor:pointer;
+    transform:translateY(-50%);
+    transition:transform .22s ease, box-shadow .22s ease;
+    z-index:4;
+    box-shadow:0 12px 24px rgba(33,11,44,.16);
+  }
+  .detalle-arrow:hover{
+    transform:translateY(-50%) scale(1.08);
+    box-shadow:0 16px 30px rgba(33,11,44,.24);
+  }
+  .detalle-arrow img{
+    display:none;
+  }
+  .detalle-arrow::before{
+    content:"";
+    position:absolute;
+    top:50%;
+    left:50%;
+    width:18px;
+    height:18px;
+    border-left:3px solid #fff;
+    border-bottom:3px solid #fff;
+    transform:translate(-35%,-50%) rotate(45deg);
+    border-radius:2px;
+  }
+  .detalle-arrow.next::before{
+    transform:translate(-65%,-50%) rotate(225deg);
+  }
+  .detalle-arrow.prev{left:-84px;}
+  .detalle-arrow.next{right:-84px;}
+  .detalle-arrow.next img{transform:rotate(180deg);}
+  @media (min-width:901px){
+    .detalle-carousel{
+      height:440px;
+      max-width:860px;
+    }
+    .detalle-arrow.prev{left:calc(-84px - 0.5cm);}
+    .detalle-arrow.next{right:calc(-84px - 0.5cm);}
+    .detalle-slide{
+      max-width:130%;
+      max-height:130%;
+    }
+    .detalle-dots{display:none;}
+  }
+
+  /* ================= COLOR ================= */
+  .color-section{padding:90px 0;background:var(--white);text-align:center;}
+  .color-desktop-cards{display:none;}
+  .color-card{
+    background:#fff;
+    border:1px solid rgba(33,11,44,.22);
+    border-radius:8px;
+    min-height:330px;
+    padding:28px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:18px;
+    box-shadow:0 18px 42px rgba(33,11,44,.08);
+    transition:transform .25s ease, box-shadow .25s ease;
+  }
+  .color-card:hover{
+    transform:scale(1.04);
+    box-shadow:0 24px 54px rgba(33,11,44,.13);
+  }
+  .color-card img{
+    width:100%;
+    height:250px;
+    object-fit:contain;
+    display:block;
+  }
+  .color-name{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    font-family:'Poppins',sans-serif;
+    font-size:14px;
+    font-weight:600;
+    color:var(--text-dark);
+  }
+  .color-swatch{
+    width:14px;
+    height:14px;
+    border-radius:50%;
+    display:inline-block;
+    box-shadow:0 0 0 1px rgba(33,11,44,.08);
+  }
+  .color-swatch.white{background:#f2f2f2;}
+  .color-swatch.black{background:#050505;}
+  .color-swatch.pink{background:#e2aab1;}
+  .color-mobile-card{display:none;}
+  .color-carousel{
+    display:flex;align-items:center;justify-content:center;gap:30px;margin-top:60px;
+  }
+  .arrow{
+    width:44px;height:44px;border-radius:50%;border:1px solid #eee;
+    display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:16px;
+    background:var(--white);flex-shrink:0;
+  }
+  .color-carousel .ph{width:190px;height:200px;}
+  .color-carousel .ph.main{width:340px;height:230px;}
+  .color-dots{display:flex;gap:10px;justify-content:center;margin-top:30px;}
+  .color-dots span{width:12px;height:12px;border-radius:50%;display:inline-block;}
+  .color-dots span.gray{background:#cfcfcf;}
+  .color-dots span.black{background:#2b2b2b;}
+  .color-dots span.pink{background:var(--salmon);}
+  @media (min-width:901px){
+    .color-desktop-cards{
+      display:grid;
+      grid-template-columns:repeat(3,minmax(0,1fr));
+      gap:28px;
+      margin-top:56px;
+      align-items:stretch;
+    }
+    .color-card:first-child img{
+      transform:translateX(-0.5cm) scale(1.1);
+    }
+    .color-section .color-carousel,
+    .color-section .color-dots{
+      display:none;
+    }
+  }
+
+  /* ================= HISTORIAS ================= */
+  .historias{padding:90px 0 110px;background:var(--white);text-align:center;}
+  .story-video{
+    display:block;
+    width:100%;
+    height:auto;
+  }
+  .story-video-wrap{
+    position:relative;
+    width:min(860px,100%);
+    margin:56px auto 0;
+    border:1px solid rgba(33,11,44,.22);
+    border-radius:8px;
+    background:#fdf3f2;
+    box-shadow:0 22px 48px rgba(33,11,44,.12);
+    overflow:hidden;
+  }
+  .story-play{
+    position:absolute;
+    top:50%;
+    left:50%;
+    width:76px;
+    height:76px;
+    border-radius:50%;
+    border:2px solid #fff;
+    background:#210B2C;
+    transform:translate(-50%,-50%);
+    display:grid;
+    place-items:center;
+    cursor:pointer;
+    box-shadow:0 14px 34px rgba(33,11,44,.22);
+    transition:transform .2s ease, box-shadow .2s ease, opacity .2s ease;
+  }
+  .story-play::before{
+    content:"";
+    width:0;
+    height:0;
+    border-top:13px solid transparent;
+    border-bottom:13px solid transparent;
+    border-left:19px solid #fff;
+    margin-left:5px;
+  }
+  .story-play:hover{
+    transform:translate(-50%,-50%) scale(1.06);
+    box-shadow:0 18px 42px rgba(33,11,44,.28);
+  }
+  .story-video-wrap.is-playing .story-play{
+    opacity:0;
+    pointer-events:none;
+  }
+
+  /* ================= FOOTER ================= */
+  footer{
+    background:var(--footer);
+    padding:70px 0 40px;
+    color:#cfc9e0;
+  }
+  .footer-grid{
+    display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;margin-bottom:50px;
+  }
+  .footer-logo-img{
+    width:106px;
+    height:auto;
+    display:block;
+  }
+  footer h4{font-family:'Parkinsans',sans-serif;color:var(--white);font-size:14px;margin-bottom:18px;letter-spacing:.04em;text-transform:uppercase;}
+  footer ul li{margin-bottom:10px;font-size:13px;color:#a49dc0;}
+  .footer-bottom{
+    border-top:1px solid #2c2543;padding-top:26px;
+    display:flex;justify-content:space-between;font-size:12px;color:#8a83a6;
+  }
+
+  /* ================= RESPONSIVE ================= */
+  @media (max-width:1100px){
+    .nav-wrap{padding:8px 2cm;}
+    nav ul{gap:22px;}
+    .hero-grid{grid-template-columns:minmax(260px,0.8fr) minmax(420px,1.2fr);}
+    .hero-left{padding-left:0;}
+    .hero-visual{height:520px;}
+  }
+
+  @media (max-width:900px){
+    .menu-icon{display:flex;width:23px;height:18px;transform:translateX(-1cm);}
+    nav{
+      position:fixed;
+      inset:0;
+      z-index:80;
+      background:var(--white);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      opacity:0;
+      visibility:hidden;
+      pointer-events:none;
+      transition:opacity .25s ease, visibility .25s ease;
+    }
+    nav ul{
+      flex-direction:column;
+      gap:28px;
+      transform:none;
+    }
+    nav a{
+      font-size:18px;
+      letter-spacing:.02em;
+      border-bottom:1px solid rgba(33,11,44,.45);
+      padding-bottom:5px;
+    }
+    .menu-close{display:flex;}
+    .menu-toggle:checked ~ nav{
+      opacity:1;
+      visibility:visible;
+      pointer-events:auto;
+    }
+    .hero-grid,.captura-grid,.conectate-grid,.config-grid,.detalle-grid{grid-template-columns:1fr;}
+    .conectate-visual .ph img{transform:none;}
+    .hero{
+      min-height:auto;
+      text-align:center;
+      padding-top:34px;
+      padding-bottom:24px;
+    }
+    .hero-left{
+      max-width:560px;
+      margin:0 auto;
+      padding-left:0;
+      transform:none;
+      transform-origin:center;
+    }
+    .hero p{margin-left:auto;margin-right:auto;}
+    .hero-actions{justify-content:center;margin-left:0;}
+    .hero-actions .accent-marks{display:none;}
+    .hero-visual{height:clamp(360px,72vw,520px);max-width:700px;margin:10px auto 0;transform:none;}
+    .hero-visual .printer-main{top:16%;left:10%;width:84%;transform:translate(-1cm,-1cm);}
+    .hero-visual .photo-flowers{top:2%;left:5%;width:18%;}
+    .hero-visual .photo-door{top:21%;left:1%;width:12.15%;transform:translate(-0.5cm,-1.5cm) rotate(-45deg);}
+    .hero-visual .sticker-purpose{top:-1%;left:2%;width:88px;}
+    .hero-visual .photo-street{bottom:12%;right:2%;width:19.2%;transform:translate(-1cm,-2cm) rotate(9deg);}
+    .hero-visual .photo-porch{bottom:3%;right:14%;width:12.48%;transform:translate(-0.5cm,-3cm) rotate(-18deg);}
+    .hero-visual .sticker-happy{bottom:21%;right:12%;width:77px;transform:translate(1.8cm,-2.8cm) rotate(12deg);}
+    .hero-visual .sticker-stunning{bottom:21%;right:-2%;width:92px;transform:translate(-1cm,-1cm) rotate(28deg);}
+    .beneficios-grid{grid-template-columns:repeat(2,1fr);}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+    .conoce-visual .callout,.conoce-dot{display:none;}
+    .color-desktop-cards{
+      display:none;
+    }
+    .color-mobile-card{
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      width:88%;
+      max-width:340px;
+      margin:38px auto 0;
+      padding:26px 22px 22px;
+      background:#fff;
+      border:1px solid rgba(33,11,44,.22);
+      border-radius:8px;
+      box-shadow:0 18px 42px rgba(33,11,44,.08);
+    }
+    .color-mobile-image{
+      width:100%;
+      height:210px;
+      object-fit:contain;
+      display:block;
+      transition:opacity .22s ease, transform .22s ease;
+    }
+    .color-mobile-image.is-white{
+      transform:translateX(-0.4cm) scale(1.1);
+    }
+    .color-mobile-image.is-pink{
+      transform:translateX(-0.1cm);
+    }
+    .color-mobile-image.is-black{
+      transform:scale(.995);
+    }
+    .color-mobile-image.is-changing{
+      opacity:.45;
+      transform:scale(.98);
+    }
+    .color-mobile-image.is-white.is-changing{
+      transform:translateX(-0.4cm) scale(1.08);
+    }
+    .color-mobile-image.is-pink.is-changing{
+      transform:translateX(-0.1cm) scale(.98);
+    }
+    .color-mobile-image.is-black.is-changing{
+      transform:scale(.975);
+    }
+    .color-mobile-options{
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      gap:18px;
+      margin-top:20px;
+    }
+    .color-mobile-option{
+      width:28px;
+      height:28px;
+      border:0;
+      border-radius:50%;
+      padding:0;
+      background:transparent;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      cursor:pointer;
+    }
+    .color-mobile-option .color-swatch{
+      width:18px;
+      height:18px;
+    }
+    .color-mobile-option.is-active{
+      outline:2px solid #210B2C;
+      outline-offset:3px;
+    }
+    .color-section .color-carousel,
+    .color-section .color-dots{
+      display:none;
+    }
+  }
+
+  @media (max-width:600px){
+    header{padding:10px 12px;}
+    .container{padding:0 26px;}
+    .nav-wrap{padding:8px 14px;}
+    .logo{width:98px;}
+    .section-title{font-size:28px;}
+    .detalle-grid > div:first-child{
+      padding:0 12px;
+    }
+    .detalle p{
+      max-width:330px;
+    }
+    .hero{padding-top:28px;padding-bottom:0;}
+    .hero-eyebrow{font-size:10px;padding:7px 14px;margin-bottom:18px;}
+    .hero h1{font-size:clamp(34px,10vw,42px);margin-bottom:18px;line-height:1.08;}
+    .hero h1 .highlight::after{bottom:-4px;height:3px;}
+    .hero p{font-size:13px;max-width:330px;margin-bottom:10px;}
+    .btn-yellow-large{width:100%;max-width:280px;}
+    .hero-visual{height:clamp(330px,100vw,430px);max-width:390px;margin-top:8px;transform:translateY(-1cm);}
+    .hero-visual .printer-main{top:24%;left:1%;width:106%;transform:none;}
+    .hero-visual .photo-flowers{top:1%;left:17%;width:19%;transform:translate(-1cm,1.2cm) rotate(-23deg);z-index:8;}
+    .hero-visual .photo-door{display:none;}
+    .hero-visual .photo-street{top:0;right:28%;bottom:auto;width:22%;transform:translate(-3cm,0.4cm) rotate(-2deg);z-index:7;}
+    .hero-visual .photo-porch{bottom:9%;right:20%;width:14%;transform:translate(1.3cm,-1cm) rotate(13deg);}
+    .hero-visual .sticker-purpose{top:5%;left:10%;width:46px;transform:translate(-0.9cm,0.4cm) rotate(-31deg);z-index:9;}
+    .hero-visual .sticker-happy{bottom:16%;right:18%;width:32px;transform:translate(1.6cm,-1cm) rotate(12deg);}
+    .hero-visual .sticker-stunning{top:8%;right:22%;bottom:auto;width:48px;transform:translate(-3.3cm,0.7cm) rotate(19deg);}
+    .beneficios,.captura,.conectate,.conoce,.guia,.configurador,.detalle,.color-section{padding:64px 0;}
+    .captura-img-wrap{
+      width:88%;
+      max-width:360px;
+      margin:0 auto;
+    }
+    .captura-text{order:-1;text-align:left;width:88%;max-width:360px;margin:0 auto;}
+    .captura-text h2{max-width:300px;line-height:1.12;}
+    .captura-text p{margin:0;}
+    .captura-img-wrap .ph{height:300px;}
+    .captura-img-wrap .sticker{width:92px;height:92px;}
+    .captura-img-wrap .sticker.top{top:-22px;right:8px;width:92px;height:92px;transform:translate(0.6cm,-0.2cm);}
+    .captura-img-wrap .sticker.bottom{bottom:-24px;left:4px;width:108px;height:108px;transform:translate(-0.15cm,1.4cm);}
+    .conectate-visual{width:100%;margin-left:auto;margin-right:auto;margin-bottom:-7.9cm;transform:translate(0.3cm,-3.5cm) scale(0.88);transform-origin:center center;}
+    .conectate-visual .sticker.top{width:44px;height:44px;transform:translate(0.2cm,3.7cm);}
+    .conectate-visual .sticker.bottom{width:181px;height:181px;transform:translate(1.2cm,-2.3cm) rotate(10deg);}
+    .conoce{padding-bottom:64px;transition:padding-bottom .32s ease;}
+    .conoce.has-active-callout{padding-bottom:190px;}
+    .conoce-visual .ph{height:320px;transform:none;overflow:visible;margin-bottom:28px;}
+    .conoce-visual .ph img{transform:translateX(-0.2cm) scale(1.21);}
+    .conoce-visual .conoce-dot{
+      display:block;
+      width:9px;
+      height:9px;
+      box-shadow:0 0 0 2px rgba(255,255,255,.88), 0 5px 12px rgba(33,11,44,.26);
+    }
+    .conoce-visual .conoce-dot::after{display:none;}
+    .conoce-dot.d1{top:12%;left:35%;transform:translateY(0.8cm);}
+    .conoce-dot.d2{top:20%;left:75%;transform:translateY(0.4cm);}
+    .conoce-dot.d3{top:31%;left:20%;transform:translateY(0.2cm);}
+    .conoce-dot.d4{top:36%;left:86%;transform:translateX(-0.2cm);}
+    .conoce-dot.d5{top:62%;left:67%;transform:translate(-0.5cm,0.2cm);}
+    .conoce-visual .callout{
+      display:block;
+      position:absolute;
+      top:348px;
+      left:50%;
+      right:auto;
+      bottom:auto;
+      width:82%;
+      max-width:300px;
+      transform:translateX(-50%);
+      text-align:left;
+      z-index:5;
+      font-size:13px;
+      transition:opacity .26s ease, visibility .26s ease, transform .26s ease;
+      transform:translate(-50%, 10px);
+    }
+    .conoce-visual .callout.is-active{transform:translate(-50%, 0);}
+    .conoce-visual .callout b{font-size:13px;}
+    .conoce-visual .callout span{font-size:13px;}
+    .guia{
+      padding:58px 0 64px;
+    }
+    .guia .section-title{
+      max-width:300px;
+      margin-left:auto;
+      margin-right:auto;
+      line-height:1.22;
+    }
+    .guia-grid{
+      flex-direction:column;
+      align-items:center;
+      gap:6px;
+      margin-top:46px;
+      transform:none;
+    }
+    .nota{
+      width:min(100%,320px);
+      min-height:286px;
+      padding:70px 42px 44px;
+      background-image:none;
+      transform:none !important;
+    }
+    .nota::before{
+      content:"";
+      position:absolute;
+      inset:0;
+      background-image:url("assets/imported/IMG-9.webp");
+      background-size:100% 100%;
+      background-repeat:no-repeat;
+      background-position:center;
+      transform:scale(1.4);
+      z-index:0;
+      pointer-events:none;
+    }
+    .nota .num,
+    .nota .label,
+    .nota p{
+      position:relative;
+      z-index:1;
+      transform:translateX(0.6cm);
+    }
+    .nota .num{
+      display:inline-block;
+      font-size:34px;
+    }
+    .nota .label{
+      display:inline-block;
+      font-size:12px;
+      margin-left:7px;
+    }
+    .nota p{
+      max-width:220px;
+      font-size:13px;
+      line-height:1.55;
+    }
+    .beneficios-grid{grid-template-columns:1fr;gap:28px;margin-top:42px;}
+    .color-carousel{gap:16px;margin-top:40px;}
+    .color-carousel .ph,.color-carousel .ph.main{width:min(100%,280px);height:190px;}
+    .config-grid > div:not(.config-visual){
+      order:1;
+      width:88%;
+      max-width:340px;
+      margin-left:auto;
+      margin-right:auto;
+    }
+    .configurador h2{
+      font-size:27px;
+      max-width:300px;
+      line-height:1.12;
+    }
+    .config-tabs{
+      transform:translateY(-0.2cm);
+    }
+    .config-tabs span{
+      font-size:11.4px;
+    }
+    .config-visual{
+      order:2;
+      height:330px;
+      margin-top:28px;
+      margin-bottom:-3.2cm;
+      overflow:visible;
+    }
+    .config-visual .base,
+    .config-visual .ph{
+      display:none;
+    }
+    .config-main-img{
+      display:block;
+      width:100%;
+      height:100%;
+      object-fit:contain;
+      transform:translate(0.2cm,-2.7cm) scale(1.17);
+      transform-origin:center center;
+    }
+    .footer-grid{grid-template-columns:1fr;gap:28px;}
+    .footer-bottom{flex-direction:column;gap:12px;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+  <div class="nav-wrap">
+    <input class="menu-toggle" type="checkbox" id="menu-toggle" aria-label="Abrir menú">
+    <div class="logo">
+      <img src="assets/imported/Logo-Canon-500x313-BLANCO.png" alt="Canon">
+    </div>
+    <label class="menu-icon" for="menu-toggle" aria-label="Abrir menú">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+    <nav>
+      <label class="menu-close" for="menu-toggle" aria-label="Cerrar menú">x</label>
+      <ul>
+        <li><a href="#hero">SELPHY CP1500</a></li>
+        <li><a href="#beneficios">BENEFICIOS</a></li>
+        <li><a href="#captura">MOVILIDAD</a></li>
+        <li><a href="#conectividad">CONECTIVIDAD</a></li>
+        <li><a href="#caracteristicas">CARACTERÍSTICAS</a></li>
+        <li><a href="#experiencias">EXPERIENCIAS</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="hero">
+  <div class="container hero-grid">
+    <div class="hero-left">
+      <div class="hero-eyebrow">SELPHY CP1500</div>
+      <h1>Fotos que<br>cobran <span class="highlight">vida</span></h1>
+      <p>Dale vida a las fotos de tus aventuras con impresión portátil de alta calidad al instante.</p>
+    </div>
+    <div class="hero-visual">
+      <img class="photo-door" src="assets/photo-door.webp" alt="Foto puerta de madera">
+      <img class="photo-flowers" src="assets/photo-girl-flowers.webp" alt="Nena con vestido blanco entre flores">
+      <img class="sticker-purpose" src="assets/sticker-purpose.png" alt="Sticker Create with purpose">
+      <img class="printer-main" src="assets/imported/IMG-1.webp" alt="Impresora Canon SELPHY CP1500 imprimiendo foto">
+      <img class="photo-street" src="assets/photo-kid-street.webp" alt="Chico caminando por la calle">
+      <img class="photo-porch" src="assets/photo-girl-porch.webp" alt="Nena sentada abrazando rodillas">
+      <img class="sticker-stunning" src="assets/sticker-stunning.png" alt="Sticker Stunning">
+      <img class="sticker-happy" src="assets/sticker-happy.png" alt="Sticker Design makes me happy">
+    </div>
+  </div>
+</section>
+
+<!-- ================= BENEFICIOS ================= -->
+<section class="beneficios" id="beneficios">
+  <div class="container center">
+    <span class="badge">BENEFICIOS</span>
+    <h2 class="section-title">Calidad, velocidad y libertad.</h2>
+  </div>
+  <div class="container beneficios-grid">
+    <div class="beneficio">
+      <div class="beneficio-icon bg1"><img src="assets/imported/icono-1.webp" alt=""></div>
+      <h3>Calidad de laboratorio</h3>
+      <p>Colores reales, negros profundos y detalles nítidos gracias a la tecnología de sublimación.</p>
+    </div>
+    <div class="beneficio">
+      <div class="beneficio-icon bg2"><img src="assets/imported/icono-2.webp" alt=""></div>
+      <h3>Imprime en 41 segundos</h3>
+      <p>Repetila tantas veces quieras para asegurar el energía del evento siempre al máximo.</p>
+    </div>
+    <div class="beneficio">
+      <div class="beneficio-icon bg3"><img src="assets/imported/icono-3.webp" alt=""></div>
+      <h3>Resistente al agua y las huellas</h3>
+      <p>Tus fotos serán al instante, listas para disfrutar sin preocuparse de nada.</p>
+    </div>
+    <div class="beneficio">
+      <div class="beneficio-icon bg4"><img src="assets/imported/icono-4.webp" alt=""></div>
+      <h3>Compacta, liviana y portátil</h3>
+      <p>Diseñada para que la muestra y tu ritmo de trabajo en cualquier lugar.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CAPTURA CADA MOMENTO ================= -->
+<section class="captura" id="captura">
+  <div class="container captura-grid">
+    <div class="captura-img-wrap">
+      <div class="ph"><img src="assets/imported/IMG-7.webp" alt="Familia usando una impresora Canon en el parque"></div>
+      <div class="sticker top"><img src="assets/imported/image-1.webp" alt="Sticker Create with purpose"></div>
+      <div class="sticker bottom"><img src="assets/imported/image-2.webp" alt="Sticker verde"></div>
+    </div>
+    <div class="captura-text">
+      <span class="badge">CAPTURA CADA MOMENTO</span>
+      <h2>Tus aventuras impresas</h2>
+      <p>Lleva la Canon SELPHY CP1500 a cada aventura y convierte esas risas en aire libre en un recuerdo que sí puedes abrazar.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONECTATE COMO QUIERAS ================= -->
+<section class="conectate" id="conectividad">
+  <div class="container center">
+    <span class="badge">CONECTATE COMO QUIERAS</span>
+    <h2 class="section-title">Imprimí al instante</h2>
+  </div>
+  <div class="container conectate-grid">
+    <div class="conex-list">
+      <div class="conex-item">
+        <div class="conex-icon"><img src="assets/imported/icono-5.webp" alt=""></div>
+        <div>
+          <h4>USB-C</h4>
+          <p>Conecta tu cámara, iPad o computadora.</p>
+        </div>
+      </div>
+      <div class="conex-item">
+        <div class="conex-icon"><img src="assets/imported/icono-6.webp" alt=""></div>
+        <div>
+          <h4>Tarjeta SD</h4>
+          <p>Directo desde tu cámara.</p>
+        </div>
+      </div>
+      <div class="conex-item">
+        <div class="conex-icon"><img src="assets/imported/icono-7.webp" alt=""></div>
+        <div>
+          <h4>Código QR</h4>
+          <p>Tus invitados se conectan con solo escanear el código.</p>
+        </div>
+      </div>
+      <div class="conex-item">
+        <div class="conex-icon"><img src="assets/imported/icono-8.webp" alt=""></div>
+        <div>
+          <h4>Wi-Fi</h4>
+          <p>Imprimí desde tu celular o Tablet.</p>
+        </div>
+      </div>
+    </div>
+    <div class="conectate-visual">
+      <div class="ph"><img src="assets/imported/Frame-1.webp" alt="Impresora Canon SELPHY conectada a celular"></div>
+      <div class="sticker top"><img src="assets/imported/2.webp" alt="Sticker Dong my best"></div>
+      <div class="sticker bottom"><img src="assets/imported/STIKER-5.webp" alt="Sticker fuego"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONOCE TU IMPRESORA ================= -->
+<section class="conoce" id="caracteristicas">
+  <div class="container">
+    <span class="badge">CONOCE TU IMPRESORA</span>
+    <h2 class="section-title">Un diseño compacto que lo tiene todo.</h2>
+    <div class="conoce-visual">
+      <div class="callout c1" id="conoce-c1"><b>Cubierta superior</b><span>Terminación moderna y mejora al agarre al manipular la impresora.</span></div>
+      <div class="callout c2" id="conoce-c2"><b>Pantalla LCD 3.5</b><span>Visualiza tus fotos, navega y elige opciones fácilmente.</span></div>
+      <div class="ph"><img src="assets/imported/dc6cf76406a1eec69d1384cdd6b8eb44.webp" alt="Impresora Canon SELPHY CP1500 abierta imprimiendo una foto"></div>
+      <button class="conoce-dot d1" type="button" data-callout="conoce-c1" aria-label="Ver cubierta superior"></button>
+      <button class="conoce-dot d2" type="button" data-callout="conoce-c2" aria-label="Ver pantalla LCD"></button>
+      <button class="conoce-dot d3" type="button" data-callout="conoce-c3" aria-label="Ver ranura de tarjeta SD"></button>
+      <button class="conoce-dot d4" type="button" data-callout="conoce-c4" aria-label="Ver compartimiento de cartucho"></button>
+      <button class="conoce-dot d5" type="button" data-callout="conoce-c5" aria-label="Ver bandeja de papel"></button>
+      <div class="callout c3" id="conoce-c3"><b>Ranura de tarjeta SD</b><span>Imprime directamente desde tu memoria.</span></div>
+      <div class="callout c4" id="conoce-c4"><b>Compartimiento de cartucho</b><span>Fácil de abrir y cambiar.</span></div>
+      <div class="callout c5" id="conoce-c5"><b>Bandeja de papel</b><span>Intercambiable según el formato que elijas.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GUIA RAPIDA ================= -->
+<section class="guia">
+  <div class="container center">
+    <span class="badge on-pink">GUÍA RÁPIDA</span>
+    <h2 class="section-title">Imprime en 3 simples pasos</h2>
+    <div class="guia-grid">
+      <div class="nota">
+        <div class="clip"></div>
+        <span class="num">01</span><span class="label">Conecta</span>
+        <p>Vinculá tu dispositivo por Wi-Fi, USB-C o Tarjeta SD.</p>
+      </div>
+      <div class="nota">
+        <div class="clip"></div>
+        <span class="num">02</span><span class="label">Elige</span>
+        <p>Seleccioná una foto desde tu galería o desde el SD.</p>
+      </div>
+      <div class="nota">
+        <div class="clip"></div>
+        <span class="num">03</span><span class="label">Imprime</span>
+        <p>Enviá la imagen y obtén tu fotografía en segundos.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONFIGURADOR ================= -->
+<section class="configurador">
+  <div class="container config-grid">
+    <div class="config-visual">
+      <img class="config-main-img" src="assets/imported/IMG-10.webp" alt="Composición de formatos de impresión">
+      <div class="base"></div>
+      <div class="ph"><span>Foto de bebé + hoja de contactos</span></div>
+      <div class="ph ph2"><span>Mano con fotos pequeñas</span></div>
+    </div>
+    <div>
+      <span class="badge">CONFIGURADOR</span>
+      <h2>Elegí el formato ideal</h2>
+      <p>Personalizá tus impresiones al instante. Elegí el formato que mejor se adapte a tu estilo y dale vida a tus momentos favoritos.</p>
+      <div class="config-tabs">
+        <span class="active">Postal</span>
+        <span>Tarjeta</span>
+        <span>Stiker</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CADA DETALLE HACE LA DIFERENCIA ================= -->
+<section class="detalle">
+  <div class="container detalle-grid">
+    <div>
+      <span class="badge on-pink">CANON SELPHY CP1500</span>
+      <h2>Cada detalle hace la diferencia</h2>
+      <p>Una mirada de cerca a todo lo que podés conectar en un solo lugar.</p>
+    </div>
+    <div class="detalle-carousel">
+      <button class="detalle-arrow prev" type="button" aria-label="Imagen anterior">
+        <img src="assets/imported/icono-9.webp" alt="">
+      </button>
+      <img class="detalle-slide active" src="assets/imported/img-1-1.webp" alt="Impresora Canon SELPHY CP1500 negra vista frontal">
+      <img class="detalle-slide" src="assets/imported/img-2.webp" alt="Impresora Canon SELPHY CP1500 negra vista trasera">
+      <img class="detalle-slide" src="assets/imported/img-3.webp" alt="Impresora Canon SELPHY CP1500 negra lateral derecho">
+      <img class="detalle-slide" src="assets/imported/img-4.webp" alt="Impresora Canon SELPHY CP1500 negra lateral izquierdo">
+      <img class="detalle-slide" src="assets/imported/img-5.webp" alt="Impresora Canon SELPHY CP1500 negra en perspectiva">
+      <button class="detalle-arrow next" type="button" aria-label="Imagen siguiente">
+        <img src="assets/imported/icono-9.webp" alt="">
+      </button>
+    </div>
+  </div>
+  <div class="dots detalle-dots">
+    <button class="active" type="button" aria-label="Ver imagen 1"></button>
+    <button type="button" aria-label="Ver imagen 2"></button>
+    <button type="button" aria-label="Ver imagen 3"></button>
+    <button type="button" aria-label="Ver imagen 4"></button>
+    <button type="button" aria-label="Ver imagen 5"></button>
+  </div>
+</section>
+
+<!-- ================= ELEGÍ TU COLOR ================= -->
+<section class="color-section">
+  <div class="container">
+    <span class="badge">ELEGÍ TU COLOR</span>
+    <h2 class="section-title">Una SELPHY que va con vos</h2>
+    <div class="color-desktop-cards" aria-label="Opciones de color SELPHY CP1500">
+      <article class="color-card">
+        <img src="assets/imported/IMG-12.webp" alt="Canon SELPHY CP1500 color blanco">
+        <div class="color-name"><span class="color-swatch white"></span><span>Blanco</span></div>
+      </article>
+      <article class="color-card">
+        <img src="assets/imported/IMG-13.webp" alt="Canon SELPHY CP1500 color negro">
+        <div class="color-name"><span class="color-swatch black"></span><span>Negro</span></div>
+      </article>
+      <article class="color-card">
+        <img src="assets/imported/IMG-14.webp" alt="Canon SELPHY CP1500 color rosa">
+        <div class="color-name"><span class="color-swatch pink"></span><span>Rosa</span></div>
+      </article>
+    </div>
+    <div class="color-mobile-card" aria-label="Selector de color SELPHY CP1500">
+      <img class="color-mobile-image is-white" src="assets/imported/IMG-12.webp" alt="Canon SELPHY CP1500 color blanco">
+      <div class="color-mobile-options" aria-label="Elegir color">
+        <button class="color-mobile-option is-active" type="button" data-color-src="assets/imported/IMG-12.webp" data-color-alt="Canon SELPHY CP1500 color blanco" aria-label="Ver color blanco" aria-pressed="true">
+          <span class="color-swatch white"></span>
+        </button>
+        <button class="color-mobile-option" type="button" data-color-src="assets/imported/IMG-13.webp" data-color-alt="Canon SELPHY CP1500 color negro" aria-label="Ver color negro" aria-pressed="false">
+          <span class="color-swatch black"></span>
+        </button>
+        <button class="color-mobile-option" type="button" data-color-src="assets/imported/IMG-14.webp" data-color-alt="Canon SELPHY CP1500 color rosa" aria-label="Ver color rosa" aria-pressed="false">
+          <span class="color-swatch pink"></span>
+        </button>
+      </div>
+    </div>
+    <div class="color-carousel">
+      <div class="arrow">‹</div>
+      <div class="ph"><span>Blanco</span></div>
+      <div class="ph main"><span>Negro (destacada)</span></div>
+      <div class="ph"><span>Rosa</span></div>
+      <div class="arrow">›</div>
+    </div>
+    <div class="color-dots">
+      <span class="gray"></span><span class="black"></span><span class="pink"></span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HISTORIAS QUE PERMANECEN ================= -->
+<section class="historias" id="experiencias">
+  <div class="container">
+    <span class="badge">HISTORIAS QUE PERMANECEN</span>
+    <h2 class="section-title">Tu historia en tus manos.</h2>
+    <p class="section-sub center">Porque cada momento guardado merece conservarse para siempre.</p>
+    <div class="story-video-wrap">
+      <video class="story-video" playsinline preload="metadata">
+        Tu video original supera 25 MB. Subilo con Git LFS o reemplaza este bloque por una version comprimida.
+      </video>
+      <button class="story-play" type="button" aria-label="Reproducir video"></button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container footer-grid">
+    <div>
+      <img class="footer-logo-img" src="assets/imported/Logo-Canon-500x313-BLANCO.png" alt="Canon">
+    </div>
+    <div>
+      <h4>Producto</h4>
+      <ul>
+        <li>SELPHY CP1500</li>
+        <li>Beneficios</li>
+        <li>Conectividad</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Soporte</h4>
+      <ul>
+        <li>Preguntas frecuentes</li>
+        <li>Contacto</li>
+        <li>Garantía</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Canon</h4>
+      <ul>
+        <li>Sobre nosotros</li>
+        <li>Tiendas</li>
+        <li>Redes sociales</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 Canon. Todos los derechos reservados.</span>
+    <span>Términos y condiciones · Privacidad</span>
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll('nav a[href^="#"]').forEach((link) => {
+    link.addEventListener('click', () => {
+      const menuToggle = document.getElementById('menu-toggle');
+      if (menuToggle) menuToggle.checked = false;
+    });
+  });
+
+  document.querySelectorAll('.conoce-dot[data-callout]').forEach((dot) => {
+    dot.addEventListener('click', () => {
+      const target = document.getElementById(dot.dataset.callout);
+      const isActive = dot.classList.contains('is-active');
+      const section = dot.closest('.conoce');
+
+      document.querySelectorAll('.conoce-dot.is-active').forEach((activeDot) => activeDot.classList.remove('is-active'));
+      document.querySelectorAll('.conoce-visual .callout.is-active').forEach((callout) => callout.classList.remove('is-active'));
+      document.querySelectorAll('.conoce.has-active-callout').forEach((activeSection) => activeSection.classList.remove('has-active-callout'));
+
+      if (!isActive && target) {
+        dot.classList.add('is-active');
+        target.classList.add('is-active');
+        section?.classList.add('has-active-callout');
+      }
+    });
+  });
+
+  const detalleSlides = document.querySelectorAll('.detalle-slide');
+  const detalleDots = document.querySelectorAll('.detalle-dots button');
+  const detallePrev = document.querySelector('.detalle-arrow.prev');
+  const detalleNext = document.querySelector('.detalle-arrow.next');
+  const detalleCarousel = document.querySelector('.detalle-carousel');
+  let detalleIndex = 0;
+  let detalleTouchStartX = 0;
+
+  const showDetalleSlide = (index) => {
+    detalleIndex = (index + detalleSlides.length) % detalleSlides.length;
+    detalleSlides.forEach((slide) => slide.classList.remove('active'));
+    detalleDots.forEach((control) => control.classList.remove('active'));
+    detalleSlides[detalleIndex]?.classList.add('active');
+    detalleDots[detalleIndex]?.classList.add('active');
+  };
+
+  detalleDots.forEach((dot, index) => {
+    dot.addEventListener('click', () => {
+      showDetalleSlide(index);
+    });
+  });
+
+  detallePrev?.addEventListener('click', () => showDetalleSlide(detalleIndex - 1));
+  detalleNext?.addEventListener('click', () => showDetalleSlide(detalleIndex + 1));
+  detalleCarousel?.addEventListener('touchstart', (event) => {
+    detalleTouchStartX = event.changedTouches[0].clientX;
+  }, { passive:true });
+  detalleCarousel?.addEventListener('touchend', (event) => {
+    const swipeDistance = event.changedTouches[0].clientX - detalleTouchStartX;
+    if (Math.abs(swipeDistance) < 40) return;
+    showDetalleSlide(detalleIndex + (swipeDistance < 0 ? 1 : -1));
+  }, { passive:true });
+
+  document.querySelectorAll('.color-mobile-option').forEach((button) => {
+    button.addEventListener('click', () => {
+      const card = button.closest('.color-mobile-card');
+      const image = card?.querySelector('.color-mobile-image');
+      if (!image || !button.dataset.colorSrc) return;
+
+      image.classList.add('is-changing');
+      window.setTimeout(() => {
+        image.src = button.dataset.colorSrc;
+        image.alt = button.dataset.colorAlt || image.alt;
+        image.classList.toggle('is-white', button.dataset.colorSrc.includes('IMG%2012.png'));
+        image.classList.toggle('is-black', button.dataset.colorSrc.includes('IMG%2013.png'));
+        image.classList.toggle('is-pink', button.dataset.colorSrc.includes('IMG%2014.png'));
+        image.classList.remove('is-changing');
+      }, 120);
+
+      card.querySelectorAll('.color-mobile-option').forEach((option) => {
+        const isActive = option === button;
+        option.classList.toggle('is-active', isActive);
+        option.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+      });
+    });
+  });
+
+  document.querySelectorAll('.story-video-wrap').forEach((wrap) => {
+    const video = wrap.querySelector('.story-video');
+    const play = wrap.querySelector('.story-play');
+    if (!video || !play) return;
+
+    play.addEventListener('click', () => {
+      video.play();
+    });
+    video.addEventListener('play', () => wrap.classList.add('is-playing'));
+    video.addEventListener('pause', () => wrap.classList.remove('is-playing'));
+    video.addEventListener('ended', () => wrap.classList.remove('is-playing'));
+  });
+</script>
+</body>
+</html>
+
+
+
+
